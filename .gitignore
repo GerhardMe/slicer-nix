@@ -1,0 +1,38 @@
+# Nix build outputs
+result
+result-*
+
+# Local runtime data (containers, slicer extensions, cache)
+.local/
+.config/
+
+# Claude Code
+.claude/
+
+# Slicer binaries (downloaded by Nix, not needed in repo)
+Slicer
+bin/
+lib/
+libexec/
+include/
+share/
+resources/
+Raidionics-Slicer-*/
+
+# Medical imaging data (user-specific)
+DCM/
+Saved/
+
+# Slicer user preferences
+*.ini
+*.mrml
+*.mrb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
